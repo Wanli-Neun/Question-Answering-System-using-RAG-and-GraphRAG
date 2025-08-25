@@ -1,0 +1,33 @@
+# Core libraries
+requests>=2.25.1
+python-dotenv>=1.0.0
+
+# Qdrant
+qdrant-client>=1.6.0
+
+# Neo4j
+neo4j>=5.9.0
+
+# Transformer & Embedding
+transformers>=4.31.0
+torch>=1.13.1
+sentencepiece>=0.1.99
+
+# Vietnamese Semantic Evaluation
+bert-score>=0.3.13
+sentence-transformers>=2.2.2
+google-generativeai>=0.3.2
+
+# Data Science Libraries
+pandas>=1.3.0
+matplotlib>=3.4.3
+seaborn>=0.11.2
+
+# OpenRouter
+openrouter>=0.1.0
+
+# OpenAI
+openai>=0.27.0
+
+# UI Framework
+gradio>=4.18.0

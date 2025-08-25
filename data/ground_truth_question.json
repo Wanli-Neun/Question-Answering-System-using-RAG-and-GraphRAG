@@ -1,0 +1,702 @@
+[
+  {
+    "id": "Q001",
+    "question": "Bộ luật Lao động 2019 điều chỉnh những lĩnh vực nào trong quan hệ lao động?",
+    "reference_answer": "Bộ luật Lao động 2019 quy định về tiêu chuẩn lao động; quyền, nghĩa vụ, trách nhiệm của người lao động, người sử dụng lao động, tổ chức đại diện của họ trong quan hệ lao động và các quan hệ khác có liên quan như quản lý nhà nước về lao động. Ngoài ra, luật còn bao phủ cả những người làm việc không có quan hệ lao động và người lao động nước ngoài làm việc tại Việt Nam (Điều 1 và Điều 2)."
+  },
+  {
+    "id": "Q002",
+    "question": "Đối tượng nào được áp dụng theo Bộ luật Lao động 2019?",
+    "reference_answer": "Bộ luật Lao động 2019 áp dụng cho người lao động, người học nghề, người tập nghề, người làm việc không có quan hệ lao động, người sử dụng lao động, người lao động nước ngoài làm việc tại Việt Nam và các cơ quan, tổ chức, cá nhân có liên quan đến quan hệ lao động (Điều 2)."
+  },
+  {
+    "id": "Q003",
+    "question": "Thế nào là người lao động theo quy định của pháp luật?",
+    "reference_answer": "Theo Điều 3 khoản 1 Bộ luật Lao động 2019, người lao động là người làm việc cho người sử dụng lao động theo thỏa thuận, được trả lương và chịu sự quản lý, điều hành, giám sát. Độ tuổi lao động tối thiểu là 15 tuổi, trừ các trường hợp đặc biệt quy định tại Mục 1 Chương XI. Ngoài ra, người lao động có quyền thành lập tổ chức đại diện, được bảo hộ lao động và tham gia quan hệ lao động theo các nguyên tắc tại Điều 5 và Điều 7."
+  },
+  {
+    "id": "Q004",
+    "question": "Quan hệ lao động bao gồm những thành phần nào?",
+    "reference_answer": "Quan hệ lao động là mối quan hệ xã hội phát sinh từ việc thuê mướn, sử dụng lao động và trả lương giữa người lao động, người sử dụng lao động, tổ chức đại diện của các bên và cơ quan nhà nước có thẩm quyền. Quan hệ lao động bao gồm quan hệ lao động cá nhân và tập thể (Điều 3 khoản 5) và phải được thiết lập trên cơ sở đối thoại, thương lượng, tôn trọng quyền lợi hợp pháp của các bên (Điều 7)."
+  },
+  {
+    "id": "Q005",
+    "question": "Chính sách của Nhà nước trong lĩnh vực lao động là gì?",
+    "reference_answer": "Theo Điều 4, Nhà nước bảo đảm quyền lợi hợp pháp cho người lao động, khuyến khích thỏa thuận có lợi hơn cho họ, đồng thời đảm bảo quyền lợi người sử dụng lao động. Nhà nước còn tạo điều kiện phát triển nguồn nhân lực, thúc đẩy việc làm, đào tạo nghề, nâng cao kỹ năng, bảo vệ người lao động yếu thế, và xây dựng quan hệ lao động hài hòa, tiến bộ. Những chính sách này liên quan đến nhiều điều trong luật như Điều 5 (quyền NLĐ), Điều 6 (quyền NSDLĐ) và các điều luật về đào tạo nghề, bảo hiểm, an toàn lao động ở các chương sau."
+  },
+  {
+    "id": "Q006",
+    "question": "Người lao động có những quyền gì theo Bộ luật Lao động 2019?",
+    "reference_answer": "Người lao động có quyền làm việc, tự do chọn nghề nghiệp và nơi làm việc, không bị phân biệt đối xử, hưởng lương phù hợp, được nghỉ phép, gia nhập tổ chức đại diện, đình công, đơn phương chấm dứt hợp đồng, và từ chối làm việc nếu có nguy cơ rõ ràng đến tính mạng (Điều 5 khoản 1). Các quyền này được bảo đảm qua nhiều điều khác như Điều 8 (hành vi bị cấm), Điều 122 (xử lý kỷ luật) và các chương về hợp đồng, tiền lương, điều kiện làm việc."
+  },
+  {
+    "id": "Q007",
+    "question": "Người lao động có những nghĩa vụ gì theo quy định của pháp luật?",
+    "reference_answer": "Người lao động phải thực hiện hợp đồng, tuân thủ kỷ luật, quy chế của doanh nghiệp, và các quy định về bảo hiểm, giáo dục nghề nghiệp, an toàn lao động (Điều 5 khoản 2). Ngoài ra, họ còn có trách nhiệm tham gia đối thoại, thương lượng và bảo vệ quyền lợi bản thân theo đúng quy định (liên quan đến Điều 7, 122 và các điều về hợp đồng)."
+  },
+  {
+    "id": "Q008",
+    "question": "Người sử dụng lao động có quyền và nghĩa vụ gì?",
+    "reference_answer": "Theo Điều 6, người sử dụng lao động có quyền tuyển dụng, quản lý, khen thưởng, xử lý vi phạm, thành lập tổ chức đại diện, tham gia đối thoại, đình công và các quyền khác theo luật. Đồng thời, họ có nghĩa vụ thực hiện hợp đồng, tôn trọng người lao động, tổ chức đối thoại, đào tạo nghề, phòng chống quấy rối và thực hiện các quy định về bảo hiểm, an toàn lao động. Các điều luật khác như Điều 122 (kỷ luật), Điều 118 (đối thoại), Điều 144 (đào tạo nghề) cũng mở rộng các trách nhiệm này."
+  },
+  {
+    "id": "Q009",
+    "question": "Quan hệ lao động được xây dựng trên những nguyên tắc nào?",
+    "reference_answer": "Quan hệ lao động được thiết lập trên nguyên tắc tự nguyện, thiện chí, bình đẳng, hợp tác, tôn trọng quyền lợi hợp pháp của các bên (Điều 7). Đồng thời, Nhà nước và tổ chức công đoàn có vai trò hỗ trợ, giám sát, bảo vệ quyền lợi và góp phần xây dựng mối quan hệ lao động hài hòa, tiến bộ và ổn định. Điều này có liên quan đến Điều 4 (chính sách nhà nước), Điều 74 (thương lượng tập thể) và Điều 8 (hành vi bị cấm)."
+  },
+  {
+    "id": "Q010",
+    "question": "Những hành vi nào bị nghiêm cấm trong lĩnh vực lao động?",
+    "reference_answer": "Theo Điều 8 Bộ luật Lao động 2019, các hành vi bị cấm bao gồm: phân biệt đối xử, cưỡng bức lao động, ngược đãi, quấy rối tình dục, lợi dụng danh nghĩa dạy nghề để bóc lột, sử dụng lao động chưa đào tạo cho công việc bắt buộc phải có chứng chỉ, và lừa gạt để mua bán người. Ngoài ra, Điều 145–147 trong chương sau còn quy định cụ thể việc cấm sử dụng lao động chưa thành niên và các hình thức bảo vệ nhóm lao động yếu thế."
+  },
+  {
+    "id": "Q011",
+    "question": "Theo Bộ luật Lao động 2019, việc làm là gì?",
+    "reference_answer": "Theo Điều 9, việc làm là hoạt động lao động tạo ra thu nhập mà pháp luật không cấm. Khái niệm này bao gồm cả việc làm chính thức, việc làm không có hợp đồng, lao động tự do và lao động trong khu vực phi chính thức. Ngoài ra, các chương khác như chương về hợp đồng lao động và đào tạo nghề cũng góp phần định hình bản chất của việc làm trong hệ thống pháp luật lao động."
+  },
+  {
+    "id": "Q012",
+    "question": "Trách nhiệm giải quyết việc làm thuộc về ai?",
+    "reference_answer": "Theo Điều 9 khoản 2, trách nhiệm giải quyết việc làm không chỉ thuộc về Nhà nước mà còn thuộc về người sử dụng lao động và toàn xã hội. Ngoài ra, chính sách khuyến khích tạo việc làm, hỗ trợ học nghề và phát triển thị trường lao động cũng được đề cập trong Điều 4, Điều 31 (về dịch vụ việc làm) và các chương về đào tạo nghề, việc làm cho người yếu thế."
+  },
+  {
+    "id": "Q013",
+    "question": "Người lao động có những quyền gì trong việc tìm kiếm việc làm?",
+    "reference_answer": "Theo Điều 10, người lao động có quyền tự do lựa chọn việc làm, nơi làm việc và người sử dụng lao động mà pháp luật không cấm. Họ có thể trực tiếp liên hệ hoặc thông qua các tổ chức dịch vụ việc làm. Những quyền này được bảo vệ bởi các quy định chống phân biệt đối xử (Điều 8), quyền tự do làm việc (Điều 5), và hệ thống hỗ trợ tìm việc trong Luật Việc làm."
+  },
+  {
+    "id": "Q014",
+    "question": "Người lao động có bắt buộc phải thông qua trung gian để tìm việc không?",
+    "reference_answer": "Không. Theo Điều 10 khoản 2, người lao động có thể trực tiếp liên hệ với người sử dụng lao động hoặc thông qua tổ chức dịch vụ việc làm. Việc tiếp cận cơ hội việc làm là tự do và linh hoạt. Bên cạnh đó, Điều 36 Luật Việc làm quy định thêm các loại hình trung tâm dịch vụ việc làm công lập và tư nhân hỗ trợ người lao động."
+  },
+  {
+    "id": "Q015",
+    "question": "Người sử dụng lao động có thể tuyển dụng lao động theo những hình thức nào?",
+    "reference_answer": "Theo Điều 11, người sử dụng lao động có thể tuyển dụng trực tiếp hoặc thông qua tổ chức dịch vụ việc làm và doanh nghiệp cho thuê lại lao động. Ngoài ra, Luật Việc làm và Nghị định 145/2020/NĐ-CP hướng dẫn thêm về điều kiện hoạt động của các doanh nghiệp cho thuê lại lao động và quy trình tuyển dụng minh bạch, công bằng."
+  },
+  {
+    "id": "Q016",
+    "question": "Người lao động có phải trả chi phí khi được tuyển dụng không?",
+    "reference_answer": "Theo Điều 11 khoản 2, người lao động không phải trả bất kỳ chi phí nào cho việc tuyển dụng. Quy định này nhằm ngăn chặn tình trạng môi giới trái phép, thu phí bất hợp pháp, bảo vệ người lao động khỏi bị lạm dụng. Thêm vào đó, Bộ luật Hình sự cũng có quy định xử lý các hành vi lừa đảo, môi giới lao động trái phép."
+  },
+  {
+    "id": "Q017",
+    "question": "Trách nhiệm của người sử dụng lao động trong quản lý lao động là gì?",
+    "reference_answer": "Theo Điều 12, người sử dụng lao động phải lập, cập nhật, quản lý sổ lao động (giấy hoặc điện tử), khai trình lao động trong vòng 30 ngày kể từ khi bắt đầu hoạt động và định kỳ báo cáo tình hình thay đổi lao động. Các nghĩa vụ này được kết nối với trách nhiệm quản lý an sinh xã hội (bảo hiểm xã hội, y tế) và thực hiện quy định của Điều 6 (nghĩa vụ NSDLĐ), Điều 145 (lao động chưa thành niên), và các điều về hợp đồng lao động."
+  },
+  {
+    "id": "Q018",
+    "question": "Khi nào người sử dụng lao động phải khai trình việc sử dụng lao động?",
+    "reference_answer": "Theo Điều 12 khoản 2, trong vòng 30 ngày kể từ ngày bắt đầu hoạt động, người sử dụng lao động phải khai trình việc sử dụng lao động với cơ quan chuyên môn của UBND cấp tỉnh và cơ quan bảo hiểm xã hội. Đây là một phần trong hệ thống giám sát lao động, liên quan đến các quy định về đăng ký hợp đồng, đóng bảo hiểm (Điều 6, Điều 21), và việc xử phạt hành chính nếu không tuân thủ."
+  },
+  {
+    "id": "Q019",
+    "question": "Người sử dụng lao động phải báo cáo những gì liên quan đến lao động?",
+    "reference_answer": "Người sử dụng lao động phải báo cáo định kỳ về tình hình thay đổi lao động, bao gồm tuyển mới, nghỉ việc, biến động nhân sự và các yếu tố liên quan đến lao động trong doanh nghiệp (Điều 12). Việc này đảm bảo cơ quan nhà nước có thể giám sát việc tuân thủ luật, đồng thời kết nối với dữ liệu bảo hiểm xã hội, quản lý hợp đồng lao động và an toàn lao động (liên quan đến Điều 21, Điều 145)."
+  },
+  {
+    "id": "Q020",
+    "question": "Chính phủ có vai trò gì trong quy định chi tiết về quản lý lao động?",
+    "reference_answer": "Theo Điều 12 khoản 3, Chính phủ chịu trách nhiệm quy định chi tiết về nội dung, biểu mẫu, thời hạn và hình thức báo cáo trong quản lý lao động. Các quy định cụ thể được thể hiện trong Nghị định 145/2020/NĐ-CP và các văn bản hướng dẫn khác. Việc này giúp chuẩn hóa công tác quản lý nhân sự, kết nối với bảo hiểm xã hội và các chính sách an sinh khác."
+  },
+  {
+    "id": "Q021",
+    "question": "Hợp đồng lao động là gì theo quy định của Bộ luật Lao động 2019?",
+    "reference_answer": "Theo Điều 13, hợp đồng lao động là sự thỏa thuận giữa người lao động và người sử dụng lao động về việc làm có trả công, điều kiện lao động, quyền và nghĩa vụ của hai bên. Nếu hai bên thỏa thuận bằng tên gọi khác nhưng có nội dung về việc làm, trả công và sự giám sát, điều hành thì vẫn được coi là hợp đồng lao động. Ngoài ra, nguyên tắc giao kết hợp đồng (Điều 15) và các nội dung bắt buộc (Điều 21) cũng là yếu tố giúp xác định bản chất hợp đồng."
+  },
+  {
+    "id": "Q022",
+    "question": "Trước khi người lao động bắt đầu làm việc, người sử dụng lao động có nghĩa vụ gì?",
+    "reference_answer": "Theo Điều 13 khoản 2, người sử dụng lao động bắt buộc phải giao kết hợp đồng lao động với người lao động trước khi nhận vào làm việc. Ngoài ra, nếu có giai đoạn thử việc, các điều kiện này cũng cần ghi rõ theo quy định tại Điều 24–27, bảo đảm tính pháp lý và quyền lợi cho người lao động."
+  },
+  {
+    "id": "Q023",
+    "question": "Hình thức hợp đồng lao động được quy định như thế nào?",
+    "reference_answer": "Theo Điều 14, hợp đồng lao động chủ yếu phải được lập bằng văn bản và thành 2 bản. Hợp đồng điện tử dưới dạng thông điệp dữ liệu cũng có giá trị pháp lý tương đương. Trường hợp ngoại lệ được giao kết bằng lời nói chỉ áp dụng cho hợp đồng dưới 1 tháng, trừ những trường hợp đặc biệt được quy định tại Điều 18, 145 và 162."
+  },
+  {
+    "id": "Q024",
+    "question": "Nguyên tắc giao kết hợp đồng lao động là gì?",
+    "reference_answer": "Theo Điều 15, việc giao kết hợp đồng phải dựa trên nguyên tắc tự nguyện, bình đẳng, thiện chí, hợp tác và trung thực. Đồng thời, nội dung hợp đồng không được trái pháp luật, thỏa ước lao động tập thể và đạo đức xã hội. Đây là nguyên tắc xuyên suốt các điều về hiệu lực, sửa đổi (Điều 23, 33) và vô hiệu hợp đồng (Điều 49)."
+  },
+  {
+    "id": "Q025",
+    "question": "Người sử dụng lao động và người lao động cần cung cấp thông tin gì khi giao kết hợp đồng?",
+    "reference_answer": "Theo Điều 16, người sử dụng lao động phải cung cấp thông tin về điều kiện làm việc, lương, thời gian làm việc, bảo hiểm, bí mật kinh doanh… Còn người lao động phải cung cấp họ tên, ngày sinh, nơi cư trú, trình độ, kỹ năng nghề, tình trạng sức khỏe… Việc cung cấp thông tin trung thực là cơ sở để bảo vệ quyền lợi và tránh tranh chấp sau này (Điều 35, 36)."
+  },
+  {
+    "id": "Q026",
+    "question": "Người sử dụng lao động không được làm gì khi giao kết hợp đồng lao động?",
+    "reference_answer": "Theo Điều 17, người sử dụng lao động không được: giữ bản chính giấy tờ của người lao động, yêu cầu ký quỹ hoặc tài sản, buộc lao động trả nợ. Các hành vi này bị nghiêm cấm và nếu vi phạm có thể bị xử lý theo quy định tại Điều 8 và các chế tài trong Bộ luật Hình sự, Luật Việc làm."
+  },
+  {
+    "id": "Q027",
+    "question": "Ai có thẩm quyền giao kết hợp đồng lao động?",
+    "reference_answer": "Theo Điều 18, người lao động hoặc người được ủy quyền hợp pháp có thể giao kết hợp đồng. Về phía người sử dụng lao động, người đại diện pháp luật hoặc người đứng đầu tổ chức có thẩm quyền. Đối với lao động dưới 18 tuổi, phải có sự đồng ý bằng văn bản của người đại diện theo pháp luật (khoản 4)."
+  },
+  {
+    "id": "Q028",
+    "question": "Người lao động có thể ký nhiều hợp đồng lao động cùng lúc không?",
+    "reference_answer": "Theo Điều 19, người lao động được phép giao kết nhiều hợp đồng với nhiều người sử dụng lao động khác nhau, miễn là thực hiện đầy đủ các nghĩa vụ đã cam kết. Việc đóng bảo hiểm trong trường hợp này tuân theo quy định riêng trong luật Bảo hiểm xã hội và các luật liên quan."
+  },
+  {
+    "id": "Q029",
+    "question": "Các loại hợp đồng lao động được chia như thế nào?",
+    "reference_answer": "Theo Điều 20, có hai loại: hợp đồng không xác định thời hạn và hợp đồng xác định thời hạn (không quá 36 tháng). Nếu sau khi hết thời hạn mà người lao động vẫn làm việc, các điều khoản về chuyển đổi hợp đồng sẽ áp dụng (khoản 2). Một số trường hợp đặc biệt được phép duy trì hợp đồng xác định thời hạn theo Điều 149, 151, 177."
+  },
+  {
+    "id": "Q030",
+    "question": "Hợp đồng lao động cần có những nội dung gì?",
+    "reference_answer": "Theo Điều 21, hợp đồng phải có: thông tin cá nhân hai bên, công việc, địa điểm làm việc, thời hạn, lương, thời gian làm việc, nghỉ ngơi, chế độ bảo hộ, bảo hiểm, đào tạo… Ngoài ra, có thể bổ sung điều khoản về bảo mật công nghệ, xử lý khi có thiên tai (khoản 2, 3)."
+  },
+  {
+    "id": "Q031",
+    "question": "Phụ lục hợp đồng lao động có giá trị pháp lý như thế nào?",
+    "reference_answer": "Theo Điều 22, phụ lục hợp đồng là bộ phận của hợp đồng lao động, có giá trị pháp lý như hợp đồng. Tuy nhiên, không được sửa đổi thời hạn hợp đồng. Nếu có nội dung khác biệt so với hợp đồng, thì thực hiện theo hợp đồng chính. Mọi sửa đổi phải ghi rõ và có hiệu lực cụ thể."
+  },
+  {
+    "id": "Q032",
+    "question": "Hợp đồng lao động có hiệu lực từ khi nào?",
+    "reference_answer": "Theo Điều 23, hợp đồng có hiệu lực từ ngày hai bên giao kết, trừ khi có thỏa thuận khác hoặc pháp luật có quy định khác. Điều này cũng liên quan đến các trường hợp thử việc (Điều 24) hoặc hợp đồng được ký trước nhưng có thời hạn bắt đầu sau."
+  },
+  {
+    "id": "Q033",
+    "question": "Thử việc được quy định như thế nào trong Bộ luật Lao động 2019?",
+    "reference_answer": "Theo Điều 24, các bên có thể thỏa thuận thử việc thông qua hợp đồng lao động hoặc hợp đồng thử việc riêng. Hợp đồng thử việc phải bao gồm các nội dung như: họ tên, địa điểm làm việc, công việc, thời gian làm việc, lương, an toàn, nghỉ ngơi (dẫn chiếu Điều 21)."
+  },
+  {
+    "id": "Q034",
+    "question": "Thời gian thử việc được quy định ra sao?",
+    "reference_answer": "Theo Điều 25, thời gian thử việc chỉ được áp dụng một lần cho một công việc. Tùy theo tính chất công việc, thời gian tối đa là: 180 ngày (quản lý doanh nghiệp), 60 ngày (trình độ cao đẳng trở lên), 30 ngày (trình độ trung cấp), 6 ngày (lao động phổ thông)."
+  },
+  {
+    "id": "Q035",
+    "question": "Tiền lương trong thời gian thử việc được tính như thế nào?",
+    "reference_answer": "Theo Điều 26, lương thử việc do hai bên thỏa thuận nhưng không được thấp hơn 85% mức lương chính thức của công việc đó. Quy định này nhằm đảm bảo người lao động không bị bóc lột trong giai đoạn thử việc."
+  },
+  {
+    "id": "Q036",
+    "question": "Kết thúc thời gian thử việc thì người sử dụng lao động cần làm gì?",
+    "reference_answer": "Theo Điều 27, người sử dụng lao động phải thông báo kết quả thử việc. Nếu đạt yêu cầu thì tiếp tục thực hiện hợp đồng đã ký hoặc ký hợp đồng mới. Nếu không đạt thì chấm dứt hợp đồng. Trong thời gian thử việc, mỗi bên có thể chấm dứt hợp đồng mà không cần báo trước hoặc bồi thường."
+  },
+  {
+    "id": "Q037",
+    "question": "Địa điểm làm việc được xác định thế nào trong hợp đồng lao động?",
+    "reference_answer": "Theo Điều 28, địa điểm làm việc được thực hiện đúng như thỏa thuận trong hợp đồng. Nếu có thỏa thuận khác thì phải được cả hai bên đồng ý. Điều này đảm bảo ổn định nơi làm việc và phòng tránh việc điều động trái ý người lao động."
+  },
+  {
+    "id": "Q038",
+    "question": "Người sử dụng lao động có được điều chuyển người lao động làm công việc khác so với hợp đồng không?",
+    "reference_answer": "Theo Điều 29, trong một số trường hợp khẩn cấp (thiên tai, dịch bệnh…), người sử dụng lao động được quyền tạm thời chuyển người lao động làm công việc khác, tối đa 60 ngày/năm. Phải báo trước 3 ngày, giữ nguyên lương 30 ngày đầu tiên, sau đó lương mới không thấp hơn 85% lương cũ."
+  },
+  {
+    "id": "Q039",
+    "question": "Hợp đồng lao động có thể tạm hoãn trong những trường hợp nào?",
+    "reference_answer": "Theo Điều 30, hợp đồng được tạm hoãn khi người lao động thực hiện nghĩa vụ quân sự, bị tạm giữ, nghỉ thai sản, được bổ nhiệm quản lý, hoặc có thỏa thuận giữa hai bên. Trong thời gian này, người lao động không hưởng lương và các quyền lợi khác, trừ khi có thỏa thuận khác."
+  },
+  {
+    "id": "Q040",
+    "question": "Khi kết thúc thời hạn tạm hoãn hợp đồng lao động, trách nhiệm của hai bên là gì?",
+    "reference_answer": "Theo Điều 31, trong vòng 15 ngày kể từ khi hết thời hạn tạm hoãn, người lao động phải quay lại làm việc và người sử dụng lao động phải nhận lại nếu hợp đồng còn hiệu lực. Nếu không thực hiện đúng, có thể phát sinh tranh chấp hoặc bị xem là đơn phương chấm dứt trái luật (Điều 39–41)."
+  },
+  {
+    "id": "Q041",
+    "question": "Người lao động có quyền gì trong việc đào tạo nghề nghiệp và phát triển kỹ năng nghề?",
+    "reference_answer": "Theo Điều 59, người lao động có quyền tự do lựa chọn đào tạo nghề nghiệp, tham gia đánh giá và công nhận kỹ năng nghề quốc gia, phát triển năng lực nghề phù hợp với nhu cầu việc làm và khả năng cá nhân. Quyền này còn được bảo vệ bởi Điều 5 về quyền nâng cao trình độ và Điều 62 về hợp đồng đào tạo nếu có sử dụng kinh phí của người sử dụng lao động."
+  },
+  {
+    "id": "Q042",
+    "question": "Nhà nước có chính sách gì để khuyến khích phát triển kỹ năng nghề cho người lao động?",
+    "reference_answer": "Theo Điều 59 khoản 2, Nhà nước khuyến khích người sử dụng lao động thành lập cơ sở giáo dục nghề nghiệp, mở lớp đào tạo tại nơi làm việc, tổ chức thi kỹ năng nghề, xây dựng tiêu chuẩn kỹ năng nghề và phát triển năng lực nghề nghiệp. Điều này liên quan đến chính sách phát triển nguồn nhân lực được quy định tại Điều 4 và Điều 60."
+  },
+  {
+    "id": "Q043",
+    "question": "Người sử dụng lao động có trách nhiệm gì trong đào tạo và nâng cao trình độ người lao động?",
+    "reference_answer": "Theo Điều 60, người sử dụng lao động phải lập kế hoạch và dành kinh phí hằng năm cho đào tạo, bồi dưỡng người lao động, kể cả khi chuyển sang nghề khác. Họ cũng phải báo cáo kết quả đào tạo cho cơ quan lao động địa phương. Ngoài ra, Điều 6 khoản 2 quy định đây là nghĩa vụ bắt buộc của người sử dụng lao động."
+  },
+  {
+    "id": "Q044",
+    "question": "Học nghề và tập nghề có khác nhau không?",
+    "reference_answer": "Có. Theo Điều 61, học nghề là đào tạo bài bản theo chương trình nghề nghiệp, còn tập nghề là hướng dẫn thực hành tại nơi làm việc với thời hạn không quá 3 tháng. Cả hai đều phải ký hợp đồng đào tạo (khoản 3) và không được thu học phí, trừ khi hoạt động dưới mô hình cơ sở giáo dục nghề nghiệp."
+  },
+  {
+    "id": "Q045",
+    "question": "Điều kiện để một người được học nghề, tập nghề là gì?",
+    "reference_answer": "Theo Điều 61 khoản 4, người học hoặc tập nghề phải từ đủ 14 tuổi và có sức khỏe phù hợp. Riêng các nghề độc hại hoặc đặc biệt nguy hiểm thì yêu cầu từ đủ 18 tuổi, trừ các lĩnh vực đặc thù như nghệ thuật, thể thao. Quy định này nhằm đảm bảo an toàn lao động (liên quan đến Điều 145 về lao động chưa thành niên)."
+  },
+  {
+    "id": "Q046",
+    "question": "Người sử dụng lao động có được thu học phí khi đào tạo tại chỗ không?",
+    "reference_answer": "Không. Theo Điều 61 khoản 3, nếu người sử dụng lao động tuyển người vào học nghề, tập nghề để làm việc cho mình thì không được thu học phí và không cần đăng ký hoạt động giáo dục nghề nghiệp. Điều này bảo vệ quyền lợi của người học nghề và tránh lợi dụng thương mại hóa hoạt động đào tạo."
+  },
+  {
+    "id": "Q047",
+    "question": "Người học nghề có được trả lương không?",
+    "reference_answer": "Theo Điều 61 khoản 5, nếu người học nghề hoặc tập nghề trực tiếp tham gia lao động thì được trả lương theo thỏa thuận với người sử dụng lao động. Mức lương có thể không bằng mức lương tối thiểu nhưng phải hợp lý, và đây cũng là một phần khuyến khích học nghề gắn với thực hành."
+  },
+  {
+    "id": "Q048",
+    "question": "Sau khi kết thúc thời gian học nghề, tập nghề thì điều gì phải được thực hiện?",
+    "reference_answer": "Theo Điều 61 khoản 6, khi đủ điều kiện, hai bên phải ký kết hợp đồng lao động sau thời gian học nghề hoặc tập nghề. Việc không ký hợp đồng có thể dẫn đến tranh chấp về quyền lợi, do đó người sử dụng lao động cần tuân thủ quy định tại Điều 13 và Điều 18."
+  },
+  {
+    "id": "Q049",
+    "question": "Khi nào cần ký hợp đồng đào tạo nghề giữa người sử dụng lao động và người lao động?",
+    "reference_answer": "Theo Điều 62 khoản 1, nếu người sử dụng lao động bỏ kinh phí để người lao động đào tạo nâng cao trong hoặc ngoài nước thì phải ký hợp đồng đào tạo nghề. Kể cả khi chi phí do đối tác tài trợ nhưng qua doanh nghiệp, vẫn phải có hợp đồng để làm căn cứ ràng buộc trách nhiệm hai bên."
+  },
+  {
+    "id": "Q050",
+    "question": "Hợp đồng đào tạo nghề phải có những nội dung gì?",
+    "reference_answer": "Theo Điều 62 khoản 2, hợp đồng đào tạo nghề phải ghi rõ: ngành nghề, thời gian, địa điểm, lương khi đào tạo, thời gian cam kết làm việc, chi phí đào tạo và trách nhiệm hoàn trả, cùng với trách nhiệm cụ thể của hai bên. Nếu không ghi rõ, có thể phát sinh tranh chấp khi người lao động nghỉ sớm."
+  },
+  {
+    "id": "Q051",
+    "question": "Chi phí đào tạo nghề được tính như thế nào?",
+    "reference_answer": "Theo Điều 62 khoản 3, chi phí đào tạo gồm: tiền thầy cô, tài liệu, vật tư, thiết bị, hỗ trợ học tập, lương và các khoản bảo hiểm trong thời gian học. Nếu học ở nước ngoài, còn tính thêm chi phí đi lại, sinh hoạt. Chi phí phải có chứng từ hợp lệ và là căn cứ để yêu cầu người lao động hoàn trả nếu vi phạm hợp đồng."
+  },
+  {
+    "id": "Q052",
+    "question": "Người lao động có bắt buộc phải hoàn trả chi phí đào tạo nếu nghỉ việc không?",
+    "reference_answer": "Có thể. Theo Điều 62 và Điều 40, nếu người lao động vi phạm cam kết sau đào tạo thì phải hoàn trả chi phí theo hợp đồng. Tuy nhiên, mức bồi thường cần căn cứ vào thỏa thuận cụ thể, chứng từ hợp lệ và thời gian làm việc đã thực hiện."
+  },
+  {
+    "id": "Q053",
+    "question": "Có quy định nào về thời hạn làm việc tối thiểu sau đào tạo không?",
+    "reference_answer": "Không có thời hạn cố định trong luật, nhưng theo Điều 62 khoản 2, thời hạn này phải được hai bên thỏa thuận rõ trong hợp đồng đào tạo nghề. Mức cam kết thường tùy theo mức độ chi phí bỏ ra và tính chất của chương trình đào tạo."
+  },
+  {
+    "id": "Q054",
+    "question": "Người sử dụng lao động có bắt buộc phải báo cáo về công tác đào tạo không?",
+    "reference_answer": "Có. Theo Điều 60 khoản 2, người sử dụng lao động phải báo cáo kết quả đào tạo hằng năm cho cơ quan chuyên môn về lao động cấp tỉnh. Điều này giúp cơ quan quản lý nhà nước giám sát, thống kê nhu cầu đào tạo và phát triển kỹ năng nghề trong xã hội."
+  },
+  {
+    "id": "Q055",
+    "question": "Nếu người lao động được đào tạo ở nước ngoài thì chi phí tính ra sao?",
+    "reference_answer": "Theo Điều 62 khoản 3, chi phí đào tạo ở nước ngoài bao gồm chi phí đi lại, sinh hoạt, học phí, lương và các khoản đóng bảo hiểm trong thời gian học. Đây là cơ sở để quy định trách nhiệm hoàn trả nếu người lao động không thực hiện đúng cam kết làm việc sau đào tạo."
+  },
+  {
+    "id": "Q056",
+    "question": "Việc đào tạo lại nghề cho người lao động được quy định thế nào?",
+    "reference_answer": "Theo Điều 60, đào tạo lại là trách nhiệm của người sử dụng lao động khi điều chuyển công việc hoặc có nhu cầu sử dụng mới. Quy định này cũng liên quan đến các trường hợp thay đổi cơ cấu công nghệ tại Điều 42, nơi mà đào tạo lại là điều kiện để hạn chế sa thải hàng loạt."
+  },
+  {
+    "id": "Q057",
+    "question": "Có cần đăng ký hoạt động giáo dục nghề nghiệp nếu chỉ đào tạo nội bộ không?",
+    "reference_answer": "Không cần. Theo Điều 61 khoản 3, người sử dụng lao động đào tạo nội bộ cho người lao động làm việc cho mình thì không cần đăng ký giáo dục nghề nghiệp. Tuy nhiên, nếu đào tạo mang tính chất thương mại cho bên thứ ba thì phải đăng ký theo Luật Giáo dục nghề nghiệp."
+  },
+  {
+    "id": "Q058",
+    "question": "Người học nghề trong thời gian đào tạo có được hưởng các quyền lao động không?",
+    "reference_answer": "Chỉ khi trực tiếp tham gia lao động thì người học nghề mới được trả lương theo Điều 61 khoản 5. Họ chưa được coi là người lao động theo hợp đồng, nên chưa được áp dụng đầy đủ các quyền tại Điều 5. Sau khi ký hợp đồng lao động, họ mới chính thức có các quyền đó."
+  },
+  {
+    "id": "Q059",
+    "question": "Người sử dụng lao động có được đào tạo người ngoài doanh nghiệp không?",
+    "reference_answer": "Có thể. Theo Điều 59 khoản 2, người sử dụng lao động có thể mở lớp đào tạo nghề cho người ngoài xã hội nếu đủ điều kiện. Đây là chính sách được Nhà nước khuyến khích nhằm nâng cao chất lượng nguồn nhân lực chung."
+  },
+  {
+    "id": "Q060",
+    "question": "Việc đào tạo nghề gắn với nhu cầu việc làm được thể hiện như thế nào trong luật?",
+    "reference_answer": "Theo Điều 59 và 60, đào tạo nghề phải xuất phát từ nhu cầu thực tế của người lao động và yêu cầu phát triển của doanh nghiệp. Người sử dụng lao động không chỉ đào tạo kỹ năng hiện tại mà còn có trách nhiệm phát triển năng lực dài hạn, phù hợp với thị trường và chiến lược nhân sự."
+  },
+  {
+    "id": "Q061",
+    "question": "Người lao động có quyền gì trong việc lựa chọn và phát triển kỹ năng nghề nghiệp?",
+    "reference_answer": "Người lao động có quyền tự do lựa chọn đào tạo nghề nghiệp, tham gia đánh giá và công nhận kỹ năng nghề quốc gia, phát triển năng lực nghề nghiệp phù hợp với nhu cầu việc làm và khả năng của mình (Điều 59). Ngoài ra, trong quá trình học nghề hoặc tập nghề, họ cũng có thể được trả lương nếu có tham gia lao động (Điều 61.5)."
+  },
+  {
+    "id": "Q062",
+    "question": "Nhà nước có chính sách gì để khuyến khích phát triển kỹ năng nghề cho người lao động?",
+    "reference_answer": "Nhà nước khuyến khích người sử dụng lao động có đủ điều kiện thực hiện đào tạo nghề, tổ chức thi kỹ năng nghề, phối hợp với cơ sở giáo dục nghề nghiệp và tham gia xây dựng tiêu chuẩn kỹ năng nghề (Điều 59.2). Điều này phù hợp với chính sách phát triển nguồn nhân lực nêu tại Điều 4 Bộ luật Lao động 2019."
+  },
+  {
+    "id": "Q063",
+    "question": "Người sử dụng lao động có trách nhiệm như thế nào trong việc đào tạo và phát triển kỹ năng nghề?",
+    "reference_answer": "Người sử dụng lao động phải xây dựng kế hoạch hằng năm, dành kinh phí đào tạo, bồi dưỡng, nâng cao trình độ và kỹ năng nghề (Điều 60.1). Đồng thời, họ phải thông báo kết quả đào tạo cho cơ quan chuyên môn về lao động tại tỉnh (Điều 60.2). Đây là nghĩa vụ thể hiện trách nhiệm xã hội theo Điều 6."
+  },
+  {
+    "id": "Q064",
+    "question": "Học nghề và tập nghề có khác nhau không và khác nhau như thế nào?",
+    "reference_answer": "Có, học nghề là đào tạo nghề tại nơi làm việc theo chương trình cụ thể, còn tập nghề là hướng dẫn thực hành công việc theo vị trí việc làm, với thời hạn không quá 3 tháng (Điều 61.1, 61.2). Cả hai đều không yêu cầu đăng ký hoạt động giáo dục nghề và không được thu học phí (Điều 61.3)."
+  },
+  {
+    "id": "Q065",
+    "question": "Người học nghề, tập nghề cần đáp ứng những điều kiện gì?",
+    "reference_answer": "Người học/tập nghề phải từ đủ 14 tuổi, có sức khỏe phù hợp. Nếu nghề nằm trong danh mục nặng nhọc, độc hại thì phải từ đủ 18 tuổi, trừ lĩnh vực nghệ thuật, thể thao (Điều 61.4). Đây là nội dung liên quan đến an toàn lao động, được nhắc thêm ở Điều 5.1.b và Điều 137."
+  },
+  {
+    "id": "Q066",
+    "question": "Người học nghề có được trả lương trong thời gian học không?",
+    "reference_answer": "Có, nếu họ trực tiếp hoặc tham gia vào lao động tại nơi làm việc, thì được người sử dụng lao động trả lương theo thỏa thuận (Điều 61.5). Ngoài ra, chi phí này có thể được tính vào chi phí đào tạo nếu có hợp đồng đào tạo nghề (Điều 62.3)."
+  },
+  {
+    "id": "Q067",
+    "question": "Khi kết thúc học nghề hoặc tập nghề thì bước tiếp theo là gì?",
+    "reference_answer": "Sau khi hết thời gian học/tập nghề, nếu đủ điều kiện, hai bên phải ký kết hợp đồng lao động (Điều 61.6). Việc ký kết hợp đồng cần tuân theo các quy định tại Chương III của Bộ luật Lao động, đặc biệt là Điều 14 và Điều 20."
+  },
+  {
+    "id": "Q068",
+    "question": "Trong trường hợp nào phải ký hợp đồng đào tạo nghề?",
+    "reference_answer": "Phải ký hợp đồng đào tạo nghề nếu người lao động được đào tạo nâng cao trình độ, kỹ năng trong hoặc ngoài nước bằng kinh phí của người sử dụng lao động (Điều 62.1). Hợp đồng phải có đầy đủ nội dung quy định tại Điều 62.2 và làm thành 2 bản."
+  },
+  {
+    "id": "Q069",
+    "question": "Một hợp đồng đào tạo nghề cần có những nội dung nào?",
+    "reference_answer": "Hợp đồng đào tạo nghề phải có: nghề đào tạo, địa điểm và thời gian, tiền lương trong thời gian đào tạo, thời hạn cam kết làm việc, chi phí đào tạo, trách nhiệm hoàn trả và trách nhiệm hai bên (Điều 62.2)."
+  },
+  {
+    "id": "Q070",
+    "question": "Chi phí đào tạo nghề được tính bao gồm những khoản gì?",
+    "reference_answer": "Chi phí đào tạo bao gồm: tiền công cho người dạy, tài liệu, thiết bị, lương, BHXH, BHYT, BHTN cho người học và chi phí khác có chứng từ. Nếu đào tạo ở nước ngoài thì thêm chi phí đi lại và sinh hoạt (Điều 62.3)."
+  },
+  {
+    "id": "Q071",
+    "question": "Người sử dụng lao động có quyền thu học phí từ người học nghề không?",
+    "reference_answer": "Không. Người sử dụng lao động không được thu học phí khi tuyển người vào học nghề, tập nghề để làm việc cho mình (Điều 61.3). Đây là quy định bắt buộc để bảo vệ quyền lợi của người lao động."
+  },
+  {
+    "id": "Q072",
+    "question": "Người sử dụng lao động có phải đăng ký hoạt động giáo dục nghề nghiệp không?",
+    "reference_answer": "Không cần đăng ký nếu chỉ tuyển người vào học nghề, tập nghề để làm việc cho mình (Điều 61.3). Tuy nhiên, nếu họ mở cơ sở giáo dục nghề nghiệp thì phải tuân theo Luật Giáo dục nghề nghiệp (Điều 59.2.a)."
+  },
+  {
+    "id": "Q073",
+    "question": "Người sử dụng lao động có thể tổ chức thi kỹ năng nghề không?",
+    "reference_answer": "Có. Họ có thể tổ chức thi kỹ năng nghề, đánh giá, công nhận kỹ năng nghề, và tham gia hội đồng kỹ năng nghề (Điều 59.2.b). Đây là một phần trong việc khuyến khích phát triển kỹ năng và năng suất lao động (Điều 4.4)."
+  },
+  {
+    "id": "Q074",
+    "question": "Người lao động có thể tham gia thi đánh giá kỹ năng nghề quốc gia như thế nào?",
+    "reference_answer": "Người lao động có thể tham gia đánh giá kỹ năng nghề quốc gia để được công nhận theo tiêu chuẩn, phục vụ cho nhu cầu việc làm và phát triển nghề nghiệp (Điều 59.1). Đây là chính sách khuyến khích được hỗ trợ bởi Nhà nước và người sử dụng lao động."
+  },
+  {
+    "id": "Q075",
+    "question": "Chính phủ có trách nhiệm gì liên quan đến việc đào tạo nghề trong doanh nghiệp?",
+    "reference_answer": "Chính phủ có trách nhiệm quy định chi tiết việc quản lý đào tạo nghề, đặc biệt là báo cáo kết quả đào tạo, quy định chi phí, nội dung hợp đồng đào tạo và giám sát thực hiện (Điều 60.2, Điều 62.3)."
+  },
+  {
+    "id": "Q076",
+    "question": "Ai có thể tham gia vào hội đồng kỹ năng nghề và xây dựng tiêu chuẩn nghề?",
+    "reference_answer": "Người sử dụng lao động đủ điều kiện có thể tham gia hội đồng kỹ năng nghề, dự báo nhu cầu lao động, xây dựng tiêu chuẩn kỹ năng nghề (Điều 59.2.b). Điều này giúp tăng tính thực tiễn và phù hợp của chương trình đào tạo."
+  },
+  {
+    "id": "Q077",
+    "question": "Có bắt buộc người lao động phải hoàn trả chi phí đào tạo không?",
+    "reference_answer": "Chỉ bắt buộc nếu trong hợp đồng đào tạo có cam kết và người lao động vi phạm thời hạn cam kết làm việc sau đào tạo (Điều 62.2.c, 62.2.d). Trách nhiệm hoàn trả phải nêu rõ trong hợp đồng."
+  },
+  {
+    "id": "Q078",
+    "question": "Thời hạn tập nghề tối đa là bao lâu?",
+    "reference_answer": "Thời hạn tập nghề để làm việc cho người sử dụng lao động không được quá 03 tháng (Điều 61.2). Đây là giới hạn pháp lý bắt buộc nhằm ngăn việc lợi dụng hình thức tập nghề kéo dài không công."
+  },
+  {
+    "id": "Q079",
+    "question": "Người tập nghề có quyền ký hợp đồng lao động không?",
+    "reference_answer": "Có. Sau khi kết thúc tập nghề, nếu đủ điều kiện, người tập nghề có thể ký hợp đồng lao động chính thức với người sử dụng lao động (Điều 61.6). Quy trình ký kết được quy định tại Chương III – Hợp đồng lao động."
+  },
+  {
+    "id": "Q080",
+    "question": "Người lao động được hỗ trợ gì khi tham gia đào tạo nâng cao kỹ năng nghề?",
+    "reference_answer": "Người lao động có thể được hỗ trợ về tiền lương, bảo hiểm xã hội, bảo hiểm y tế và chi phí học tập nếu đào tạo bằng kinh phí của người sử dụng lao động (Điều 62.3). Đồng thời, họ cũng được Nhà nước khuyến khích phát triển năng lực nghề (Điều 4.4, Điều 59)."
+  },
+  {
+    "id": "Q081",
+    "question": "Tiền lương được định nghĩa như thế nào trong Bộ luật Lao động 2019?",
+    "reference_answer": "Theo Điều 90, tiền lương là số tiền mà người sử dụng lao động trả cho người lao động theo thỏa thuận để thực hiện công việc, bao gồm mức lương theo công việc hoặc chức danh, phụ cấp lương và các khoản bổ sung khác. Ngoài ra, người sử dụng lao động phải trả lương bình đẳng, không phân biệt giới tính với công việc có giá trị như nhau, và đảm bảo mức lương không thấp hơn mức tối thiểu theo quy định tại Điều 91."
+  },
+  {
+    "id": "Q082",
+    "question": "Mức lương tối thiểu được xác lập và điều chỉnh dựa trên những yếu tố nào?",
+    "reference_answer": "Theo Điều 91, mức lương tối thiểu được xác lập theo vùng, ấn định theo tháng và giờ. Việc điều chỉnh mức lương tối thiểu dựa trên mức sống tối thiểu của người lao động và gia đình, mức lương thị trường, chỉ số giá tiêu dùng, tốc độ tăng trưởng kinh tế, cung cầu lao động, việc làm và thất nghiệp, năng suất lao động, và khả năng chi trả của doanh nghiệp. Quyết định mức lương tối thiểu do Chính phủ công bố theo khuyến nghị của Hội đồng tiền lương quốc gia (Điều 92)."
+  },
+  {
+    "id": "Q083",
+    "question": "Hội đồng tiền lương quốc gia có vai trò gì trong việc xác lập mức lương tối thiểu?",
+    "reference_answer": "Theo Điều 92, Hội đồng tiền lương quốc gia là cơ quan tư vấn cho Chính phủ về mức lương tối thiểu và chính sách tiền lương. Hội đồng này gồm đại diện Bộ Lao động – Thương binh và Xã hội, Tổng Liên đoàn Lao động Việt Nam, tổ chức đại diện người sử dụng lao động ở trung ương và chuyên gia độc lập. Chính phủ quy định chức năng, nhiệm vụ, cơ cấu và hoạt động của Hội đồng."
+  },
+  {
+    "id": "Q084",
+    "question": "Người sử dụng lao động có nghĩa vụ gì khi xây dựng thang lương, bảng lương?",
+    "reference_answer": "Theo Điều 93, người sử dụng lao động phải xây dựng thang lương, bảng lương và định mức lao động làm cơ sở cho tuyển dụng, trả lương. Họ phải tham khảo ý kiến tổ chức đại diện người lao động tại cơ sở (nếu có), công khai trước khi áp dụng. Mức lao động phải đảm bảo số đông người lao động thực hiện được trong thời giờ làm việc bình thường và phải được thử nghiệm trước khi ban hành."
+  },
+  {
+    "id": "Q085",
+    "question": "Nguyên tắc trả lương được quy định như thế nào?",
+    "reference_answer": "Theo Điều 94, người sử dụng lao động phải trả lương trực tiếp, đầy đủ, đúng hạn. Nếu người lao động không thể nhận trực tiếp, có thể ủy quyền hợp pháp. Họ không được can thiệp vào quyền sử dụng lương của người lao động, không ép buộc sử dụng lương cho hàng hóa/dịch vụ do doanh nghiệp chỉ định."
+  },
+  {
+    "id": "Q086",
+    "question": "Khi trả lương, người sử dụng lao động cần tuân thủ những quy định nào?",
+    "reference_answer": "Theo Điều 95, lương trả dựa trên thỏa thuận trong hợp đồng, năng suất và chất lượng công việc. Phải trả bằng tiền Việt Nam, trừ trường hợp lao động nước ngoài. Mỗi lần trả lương cần có bảng kê chi tiết: lương, lương làm thêm giờ, ban đêm và các khoản bị khấu trừ nếu có."
+  },
+  {
+    "id": "Q087",
+    "question": "Có những hình thức trả lương nào được phép theo luật?",
+    "reference_answer": "Theo Điều 96, người sử dụng lao động và người lao động được thỏa thuận về hình thức trả lương: theo thời gian, sản phẩm hoặc khoán. Lương có thể trả bằng tiền mặt hoặc qua tài khoản ngân hàng (người sử dụng lao động chịu phí mở tài khoản và chuyển khoản)."
+  },
+  {
+    "id": "Q088",
+    "question": "Kỳ hạn trả lương được quy định như thế nào?",
+    "reference_answer": "Theo Điều 97, người lao động được trả lương theo chu kỳ: theo giờ/ngày/tuần không quá 15 ngày phải gộp trả một lần; theo tháng: trả mỗi tháng hoặc nửa tháng; theo sản phẩm/khoán thì trả theo khối lượng hoặc tạm ứng nếu kéo dài. Nếu chậm lương quá 15 ngày, người sử dụng lao động phải đền bù ít nhất bằng lãi suất ngân hàng nơi mở tài khoản trả lương."
+  },
+  {
+    "id": "Q089",
+    "question": "Tiền lương làm thêm giờ, làm ban đêm và làm thêm giờ vào ban đêm được tính như thế nào?",
+    "reference_answer": "Theo Điều 98: làm thêm giờ ngày thường: ít nhất 150%, ngày nghỉ hằng tuần: 200%, lễ/tết/ngày nghỉ hưởng lương: 300%. Làm việc ban đêm: thêm 30%. Làm thêm vào ban đêm: cộng thêm 20% tiền lương so với ban ngày. Các khoản này tính trên đơn giá hoặc lương thực trả."
+  },
+  {
+    "id": "Q090",
+    "question": "Trong trường hợp ngừng việc, người lao động có được trả lương không?",
+    "reference_answer": "Theo Điều 99, nếu ngừng việc do lỗi của người sử dụng lao động thì người lao động được trả đủ lương. Nếu do lỗi của người lao động, chỉ họ không được trả lương. Nếu do sự cố khách quan (thiên tai, dịch bệnh, lý do kinh tế...), hai bên thỏa thuận, nhưng 14 ngày đầu phải trả không thấp hơn mức lương tối thiểu."
+  },
+  {
+    "id": "Q091",
+    "question": "Trách nhiệm của người sử dụng lao động trong trường hợp trả lương qua người cai thầu là gì?",
+    "reference_answer": "Theo Điều 100, nếu sử dụng người cai thầu, chủ chính phải có danh sách và đảm bảo họ tuân thủ quy định trả lương, an toàn, vệ sinh. Nếu người trung gian không trả đủ lương, chủ chính phải chịu trách nhiệm thanh toán và có quyền yêu cầu bồi thường hoặc giải quyết tranh chấp."
+  },
+  {
+    "id": "Q092",
+    "question": "Người lao động có được tạm ứng tiền lương không?",
+    "reference_answer": "Theo Điều 101, người lao động được tạm ứng không tính lãi theo thỏa thuận, được tạm ứng khi nghỉ việc để làm nghĩa vụ công dân từ 1 tuần trở lên (không quá 1 tháng lương), trừ trường hợp nhập ngũ. Khi nghỉ hàng năm, được tạm ứng ít nhất bằng tiền lương những ngày nghỉ."
+  },
+  {
+    "id": "Q093",
+    "question": "Người sử dụng lao động có được khấu trừ tiền lương không?",
+    "reference_answer": "Theo Điều 102, chỉ được khấu trừ khi người lao động gây thiệt hại tài sản theo Điều 129. Người lao động có quyền biết lý do khấu trừ. Mức khấu trừ không quá 30% lương thực trả sau khi trừ bảo hiểm và thuế thu nhập cá nhân."
+  },
+  {
+    "id": "Q094",
+    "question": "Chế độ nâng lương, nâng bậc và các khoản phụ cấp, trợ cấp được quy định thế nào?",
+    "reference_answer": "Theo Điều 103, các chế độ nâng lương, nâng bậc, phụ cấp, trợ cấp và khuyến khích khác được thỏa thuận trong hợp đồng lao động, thỏa ước lao động tập thể hoặc theo quy định của người sử dụng lao động. Điều này đảm bảo quyền lợi người lao động được xét duyệt minh bạch, có thể thương lượng."
+  },
+  {
+    "id": "Q095",
+    "question": "Thưởng là gì và người sử dụng lao động có quyền quyết định như thế nào?",
+    "reference_answer": "Theo Điều 104, thưởng là tiền, tài sản hoặc hình thức khác do người sử dụng lao động quyết định dựa trên hiệu quả sản xuất, kinh doanh, mức độ hoàn thành công việc. Quy chế thưởng phải công khai tại nơi làm việc và tham khảo ý kiến tổ chức đại diện người lao động (nếu có)."
+  },
+  {
+    "id": "Q096",
+    "question": "Bộ luật có quy định gì để đảm bảo người lao động không bị phân biệt đối xử về lương?",
+    "reference_answer": "Điều 90 khoản 3 quy định người sử dụng lao động phải trả lương bình đẳng, không phân biệt giới tính với công việc có giá trị như nhau. Điều này đảm bảo quyền công bằng, phù hợp với nguyên tắc không phân biệt đối xử trong lao động và các công ước quốc tế mà Việt Nam tham gia."
+  },
+  {
+    "id": "Q097",
+    "question": "Khi nào người sử dụng lao động phải đền bù khi chậm trả lương?",
+    "reference_answer": "Theo Điều 97 khoản 4, nếu chậm trả lương từ 15 ngày trở lên, người sử dụng lao động phải đền bù ít nhất bằng số tiền lãi của số tiền trả chậm tính theo lãi suất huy động kỳ hạn 1 tháng tại ngân hàng nơi mở tài khoản trả lương cho người lao động."
+  },
+  {
+    "id": "Q098",
+    "question": "Việc chi trả tiền lương vào tài khoản ngân hàng có quy định gì đặc biệt?",
+    "reference_answer": "Theo Điều 96 khoản 2, nếu trả lương qua tài khoản cá nhân tại ngân hàng, người sử dụng lao động phải chịu phí mở tài khoản và phí chuyển tiền. Điều này nhằm đảm bảo không làm giảm thu nhập của người lao động qua các khoản phí phát sinh."
+  },
+  {
+    "id": "Q099",
+    "question": "Thang lương, bảng lương cần được công khai như thế nào trước khi thực hiện?",
+    "reference_answer": "Theo Điều 93 khoản 3, người sử dụng lao động phải công khai thang lương, bảng lương và định mức lao động tại nơi làm việc trước khi áp dụng. Đồng thời phải tham khảo ý kiến tổ chức đại diện người lao động nếu nơi làm việc có tổ chức này."
+  },
+  {
+    "id": "Q100",
+    "question": "Tiền lương làm thêm vào ngày nghỉ lễ và ban đêm được cộng dồn như thế nào?",
+    "reference_answer": "Theo Điều 98 khoản 3, người lao động làm thêm giờ vào ban đêm trong ngày lễ, ngày nghỉ sẽ được cộng cả 3 mức: ít nhất 300% (ngày lễ), thêm 30% (ban đêm) và thêm 20% (làm thêm vào ban đêm). Tổng cộng có thể lên đến ít nhất 350–370% chưa kể lương ngày lễ."
+  },
+  {
+    "id": "Q101",
+    "question": "Thời giờ làm việc bình thường của người lao động được quy định như thế nào theo Bộ luật Lao động 2019?",
+    "reference_answer": "Theo Điều 105, thời giờ làm việc bình thường không quá 8 giờ mỗi ngày và không quá 48 giờ mỗi tuần. Người sử dụng lao động có thể sắp xếp theo ngày hoặc tuần nhưng phải thông báo cho người lao động biết. Trường hợp làm theo tuần thì không quá 10 giờ mỗi ngày. Ngoài ra, pháp luật khuyến khích doanh nghiệp áp dụng tuần làm việc 40 giờ. Đồng thời, khi lao động tiếp xúc với yếu tố nguy hiểm hoặc có hại, thời gian làm việc cần tuân thủ quy chuẩn kỹ thuật quốc gia và các quy định liên quan (kết nối Điều 105 với quy định tại Điều 109 về nghỉ giữa giờ và Điều 116 về đặc thù công việc)."
+  },
+  {
+    "id": "Q102",
+    "question": "Giờ làm việc ban đêm được xác định như thế nào?",
+    "reference_answer": "Theo Điều 106 Bộ luật Lao động 2019, giờ làm việc ban đêm được tính từ 22 giờ đến 06 giờ sáng hôm sau. Các quy định liên quan đến làm thêm giờ ban đêm, chế độ trả lương, và thời gian nghỉ giữa ca trong làm việc ban đêm cũng được điều chỉnh bởi các điều luật như Điều 107 và 109."
+  },
+  {
+    "id": "Q103",
+    "question": "Người sử dụng lao động được phép yêu cầu người lao động làm thêm giờ trong những điều kiện nào?",
+    "reference_answer": "Theo Điều 107, người sử dụng lao động chỉ được huy động làm thêm giờ khi có sự đồng ý của người lao động và tuân thủ giới hạn: không quá 50% thời giờ làm việc bình thường/ngày; tổng thời gian làm việc và làm thêm không quá 12 giờ/ngày; không quá 40 giờ/tháng và 200 giờ/năm (trong trường hợp đặc biệt có thể đến 300 giờ/năm theo khoản 3 Điều 107). Điều này cần phối hợp với quy định về thời gian nghỉ ngơi (Điều 109, 111) để đảm bảo quyền lợi người lao động."
+  },
+  {
+    "id": "Q104",
+    "question": "Những ngành nghề nào được phép làm thêm giờ đến 300 giờ/năm?",
+    "reference_answer": "Theo khoản 3 Điều 107, các ngành nghề như sản xuất hàng dệt, may, da giày, điện tử, chế biến nông–lâm–ngư sản, cung cấp điện–nước–viễn thông, lọc dầu... được phép làm thêm tối đa 300 giờ/năm. Ngoài ra, những trường hợp cần giải quyết công việc cấp bách, đặc thù thời vụ hoặc do sự cố kỹ thuật, thiên tai... cũng được áp dụng. Doanh nghiệp cần thông báo cho cơ quan lao động cấp tỉnh nếu tổ chức làm thêm theo diện này (khoản 4 Điều 107)."
+  },
+  {
+    "id": "Q105",
+    "question": "Khi nào người lao động bắt buộc phải làm thêm giờ mà không được từ chối?",
+    "reference_answer": "Theo Điều 108, người lao động không được từ chối làm thêm nếu thuộc các trường hợp đặc biệt như: thực hiện lệnh động viên, huy động cho nhiệm vụ quốc phòng, an ninh; hoặc làm việc để bảo vệ tính mạng, tài sản trong thiên tai, hỏa hoạn, dịch bệnh nguy hiểm. Tuy nhiên, vẫn cần bảo đảm an toàn, sức khỏe người lao động theo quy định về an toàn vệ sinh lao động."
+  },
+  {
+    "id": "Q106",
+    "question": "Người lao động được nghỉ bao lâu trong giờ làm việc theo quy định?",
+    "reference_answer": "Theo Điều 109, người lao động làm từ 6 giờ trở lên mỗi ngày được nghỉ giữa giờ ít nhất 30 phút liên tục (nếu làm ban đêm thì ít nhất 45 phút). Nếu làm việc theo ca liên tục, thời gian nghỉ giữa giờ được tính vào giờ làm việc. Ngoài ra, người sử dụng lao động cần bố trí thêm các đợt nghỉ giải lao và ghi vào nội quy lao động."
+  },
+  {
+    "id": "Q107",
+    "question": "Nghỉ chuyển ca được quy định như thế nào?",
+    "reference_answer": "Theo Điều 110, người lao động làm việc theo ca phải được nghỉ ít nhất 12 giờ trước khi chuyển sang ca làm việc khác. Quy định này nhằm đảm bảo thời gian hồi phục sức khỏe và tránh tình trạng làm việc quá sức, đặc biệt trong môi trường làm việc có yếu tố nguy hiểm hoặc làm ban đêm (liên quan đến Điều 106 và 109)."
+  },
+  {
+    "id": "Q108",
+    "question": "Quy định nghỉ hằng tuần của người lao động như thế nào?",
+    "reference_answer": "Theo Điều 111, người lao động được nghỉ ít nhất 24 giờ liên tục mỗi tuần. Trường hợp không thể nghỉ hằng tuần do chu kỳ lao động, người sử dụng lao động phải đảm bảo bình quân 1 tháng có ít nhất 4 ngày nghỉ. Ngày nghỉ có thể rơi vào Chủ nhật hoặc ngày khác tùy theo nội quy. Nếu ngày nghỉ hằng tuần trùng ngày lễ, người lao động được nghỉ bù vào ngày làm việc kế tiếp (liên quan Điều 112)."
+  },
+  {
+    "id": "Q109",
+    "question": "Người lao động được nghỉ lễ, tết bao nhiêu ngày và có được hưởng lương không?",
+    "reference_answer": "Theo Điều 112, người lao động được nghỉ làm và hưởng nguyên lương vào các ngày lễ, tết với tổng cộng 11 ngày trong năm (bao gồm Tết Dương lịch, Âm lịch, Chiến thắng 30/4, Quốc tế Lao động 1/5, Quốc khánh 2/9, Giỗ Tổ Hùng Vương). Người lao động nước ngoài còn được nghỉ thêm 2 ngày theo quy định quốc gia của họ. Quy định này liên quan đến ngày nghỉ bù (Điều 111.3)."
+  },
+  {
+    "id": "Q110",
+    "question": "Điều kiện để người lao động được nghỉ hằng năm là gì?",
+    "reference_answer": "Theo Điều 113, người lao động làm việc đủ 12 tháng được nghỉ hằng năm có lương: 12 ngày (bình thường), 14 ngày (người khuyết tật, lao động nặng nhọc), và 16 ngày (lao động đặc biệt nặng nhọc). Nếu chưa đủ 12 tháng thì tính theo tỷ lệ thời gian làm việc. Ngoài ra, có thể thỏa thuận nghỉ gộp 3 năm/lần hoặc nhận tiền cho ngày chưa nghỉ khi thôi việc (liên quan Điều 114 về thâm niên)."
+  },
+  {
+    "id": "Q111",
+    "question": "Người lao động có được nghỉ hằng năm tăng thêm theo thâm niên không?",
+    "reference_answer": "Có. Theo Điều 114, cứ đủ 5 năm làm việc cho một người sử dụng lao động, người lao động được cộng thêm 1 ngày nghỉ hằng năm. Quy định này nhằm khuyến khích sự gắn bó lâu dài của người lao động với doanh nghiệp. Kết hợp với Điều 113, người lao động có thể có tối đa 17 ngày nghỉ hoặc nhiều hơn nếu thuộc diện đặc biệt."
+  },
+  {
+    "id": "Q112",
+    "question": "Người lao động được nghỉ việc riêng trong trường hợp nào và có được hưởng lương không?",
+    "reference_answer": "Theo Điều 115.1, người lao động được nghỉ có lương nếu kết hôn (03 ngày), con kết hôn (01 ngày), hoặc có người thân qua đời như vợ/chồng, cha mẹ, con (03 ngày). Ngoài ra, Điều 115.2 cho phép nghỉ không lương 01 ngày khi ông bà, anh chị em ruột mất hoặc cưới. Các trường hợp khác có thể thỏa thuận với người sử dụng lao động để nghỉ không hưởng lương."
+  },
+  {
+    "id": "Q113",
+    "question": "Làm thế nào để quy định giờ làm việc đối với công việc có tính chất đặc biệt?",
+    "reference_answer": "Theo Điều 116, với các công việc đặc biệt như vận tải, nghệ thuật, khai thác biển, thợ lặn, làm việc trong hầm lò..., thời giờ làm việc và nghỉ ngơi sẽ do các bộ ngành quản lý chuyên ngành quy định sau khi thống nhất với Bộ Lao động – Thương binh và Xã hội. Tuy nhiên, các quy định vẫn phải tuân thủ điều kiện nghỉ giữa giờ theo Điều 109."
+  },
+  {
+    "id": "Q114",
+    "question": "Người lao động có được tạm ứng lương khi nghỉ hằng năm không?",
+    "reference_answer": "Có. Theo khoản 5 Điều 113, nếu thời điểm nghỉ chưa đến kỳ trả lương thì người lao động được tạm ứng lương để sử dụng trong thời gian nghỉ. Điều này giúp bảo đảm điều kiện sinh hoạt trong kỳ nghỉ và quyền lợi tài chính của người lao động."
+  },
+  {
+    "id": "Q115",
+    "question": "Thời gian đi đường có được tính vào thời gian nghỉ hằng năm không?",
+    "reference_answer": "Theo khoản 6 Điều 113, nếu người lao động đi bằng phương tiện đường bộ, sắt, thủy mà thời gian đi về vượt quá 2 ngày thì từ ngày thứ 3 trở đi sẽ được tính thêm vào thời gian nghỉ hằng năm. Tuy nhiên, chỉ áp dụng cho 01 lần nghỉ/năm. Đây là quy định nhằm hỗ trợ người lao động ở xa về quê nghỉ phép."
+  },
+  {
+    "id": "Q116",
+    "question": "Người sử dụng lao động có thể sắp xếp lịch nghỉ hằng năm như thế nào?",
+    "reference_answer": "Theo khoản 4 Điều 113, người sử dụng lao động sẽ quyết định lịch nghỉ hằng năm sau khi tham khảo ý kiến người lao động. Người lao động có quyền thỏa thuận nghỉ thành nhiều đợt hoặc gộp tối đa 3 năm nghỉ/lần. Điều này cần được thông báo rõ ràng để không ảnh hưởng đến kế hoạch cá nhân của người lao động."
+  },
+  {
+    "id": "Q117",
+    "question": "Quy định nghỉ không lương ngoài trường hợp thân nhân có sự kiện là gì?",
+    "reference_answer": "Ngoài các trường hợp quy định tại khoản 1 và 2 Điều 115, người lao động có thể thỏa thuận với người sử dụng lao động để nghỉ không lương theo nhu cầu cá nhân. Miễn là được sự đồng ý, quyền nghỉ không lương được mở rộng linh hoạt. Điều này góp phần nhân văn và tạo sự chủ động cho người lao động."
+  },
+  {
+    "id": "Q118",
+    "question": "Có phải mọi trường hợp nghỉ lễ đều được hưởng lương?",
+    "reference_answer": "Theo khoản 1 Điều 112, người lao động được nghỉ làm và hưởng nguyên lương vào các ngày lễ, tết nêu rõ trong luật. Tuy nhiên, các ngày nghỉ không được quy định trong luật (ví dụ nghỉ thêm tự phát) thì không được hưởng lương trừ khi có thỏa thuận riêng với doanh nghiệp hoặc thỏa ước lao động tập thể (liên quan Điều 113, 115)."
+  },
+  {
+    "id": "Q119",
+    "question": "Người lao động nước ngoài làm việc tại Việt Nam có quyền nghỉ gì thêm?",
+    "reference_answer": "Theo khoản 2 Điều 112, ngoài các ngày lễ theo quy định của Việt Nam, người lao động là người nước ngoài được nghỉ thêm 01 ngày Tết cổ truyền dân tộc và 01 ngày Quốc khánh của nước họ. Quy định này thể hiện sự tôn trọng văn hóa và quyền lợi của lao động quốc tế."
+  },
+  {
+    "id": "Q120",
+    "question": "Nghỉ giải lao trong giờ làm việc có được ghi vào nội quy lao động không?",
+    "reference_answer": "Có. Theo khoản 2 Điều 109, ngoài thời gian nghỉ giữa giờ tối thiểu, người sử dụng lao động cần bố trí các đợt nghỉ giải lao khác và ghi rõ trong nội quy lao động. Điều này đảm bảo minh bạch và thực hiện nhất quán trong toàn bộ đơn vị sử dụng lao động."
+  },
+  {
+    "id": "Q121",
+    "question": "Kỷ luật lao động là gì theo quy định của Bộ luật Lao động 2019?",
+    "reference_answer": "Kỷ luật lao động là những quy định về việc tuân theo thời gian, công nghệ và điều hành sản xuất, kinh doanh do người sử dụng lao động ban hành trong nội quy lao động và do pháp luật quy định (Điều 117)."
+  },
+  {
+    "id": "Q122",
+    "question": "Khi nào nội quy lao động bắt buộc phải được lập thành văn bản?",
+    "reference_answer": "Người sử dụng lao động sử dụng từ 10 người lao động trở lên phải ban hành nội quy lao động bằng văn bản (Điều 118 khoản 1)."
+  },
+  {
+    "id": "Q123",
+    "question": "Những nội dung chủ yếu nào bắt buộc phải có trong nội quy lao động?",
+    "reference_answer": "Nội dung bao gồm: thời giờ làm việc và nghỉ ngơi, trật tự nơi làm việc, an toàn lao động, phòng chống quấy rối tình dục, bảo vệ tài sản và bí mật doanh nghiệp, hành vi vi phạm và hình thức xử lý kỷ luật, trách nhiệm vật chất, người có thẩm quyền xử lý kỷ luật (Điều 118 khoản 2)."
+  },
+  {
+    "id": "Q124",
+    "question": "Trước khi ban hành hoặc sửa đổi nội quy lao động, người sử dụng lao động phải làm gì?",
+    "reference_answer": "Phải tham khảo ý kiến của tổ chức đại diện người lao động tại cơ sở (nếu có) trước khi ban hành hoặc sửa đổi, bổ sung nội quy lao động (Điều 118 khoản 3)."
+  },
+  {
+    "id": "Q125",
+    "question": "Trong bao lâu sau khi ban hành nội quy lao động, người sử dụng lao động phải đăng ký?",
+    "reference_answer": "Trong thời hạn 10 ngày kể từ ngày ban hành nội quy lao động, người sử dụng lao động phải nộp hồ sơ đăng ký nội quy tại cơ quan chuyên môn về lao động cấp tỉnh (Điều 119 khoản 2)."
+  },
+  {
+    "id": "Q126",
+    "question": "Hiệu lực của nội quy lao động được tính từ thời điểm nào?",
+    "reference_answer": "Nội quy lao động có hiệu lực sau 15 ngày kể từ ngày cơ quan nhà nước có thẩm quyền nhận được đầy đủ hồ sơ đăng ký (Điều 121). Nếu dưới 10 NLĐ thì hiệu lực do NSDLĐ quyết định."
+  },
+  {
+    "id": "Q127",
+    "question": "Người sử dụng lao động có thể ủy quyền cho cơ quan nào thực hiện việc đăng ký nội quy lao động?",
+    "reference_answer": "Cơ quan chuyên môn về lao động thuộc UBND cấp tỉnh có thể ủy quyền cho cơ quan chuyên môn về lao động thuộc UBND cấp huyện thực hiện việc đăng ký nội quy lao động (Điều 119 khoản 5)."
+  },
+  {
+    "id": "Q128",
+    "question": "Việc xử lý kỷ luật lao động phải tuân theo nguyên tắc nào?",
+    "reference_answer": "Phải chứng minh được lỗi của NLĐ, có sự tham gia của tổ chức đại diện NLĐ, NLĐ có quyền bào chữa, lập biên bản và không xử lý trong các thời gian đặc biệt như nghỉ bệnh, mang thai... (Điều 122 khoản 1 và 4)."
+  },
+  {
+    "id": "Q129",
+    "question": "Có được áp dụng nhiều hình thức kỷ luật cho một hành vi vi phạm không?",
+    "reference_answer": "Không. Chỉ được áp dụng một hình thức xử lý kỷ luật lao động cho mỗi hành vi vi phạm (Điều 122 khoản 2)."
+  },
+  {
+    "id": "Q130",
+    "question": "Thời hiệu xử lý kỷ luật lao động là bao lâu?",
+    "reference_answer": "Thời hiệu là 6 tháng, hoặc 12 tháng nếu hành vi liên quan đến tài chính, tài sản, bí mật kinh doanh. Có thể gia hạn thêm tối đa 60 ngày nếu hết thời gian tạm hoãn xử lý (Điều 123)."
+  },
+  {
+    "id": "Q131",
+    "question": "Có mấy hình thức xử lý kỷ luật lao động được quy định?",
+    "reference_answer": "Có 4 hình thức: khiển trách, kéo dài thời hạn nâng lương không quá 6 tháng, cách chức, sa thải (Điều 124)."
+  },
+  {
+    "id": "Q132",
+    "question": "Hành vi nào có thể dẫn đến bị xử lý kỷ luật lao động bằng hình thức sa thải?",
+    "reference_answer": "Bao gồm: trộm cắp, tham ô, đánh bạc, gây thương tích, sử dụng ma túy, tiết lộ bí mật, thiệt hại nghiêm trọng, quấy rối tình dục tại nơi làm việc, bỏ việc nhiều ngày không lý do chính đáng (Điều 125)."
+  },
+  {
+    "id": "Q133",
+    "question": "Người lao động có được xóa kỷ luật lao động không? Điều kiện là gì?",
+    "reference_answer": "Có. Sau 3 tháng (khiển trách), 6 tháng (kéo dài nâng lương), 3 năm (cách chức) nếu không vi phạm tiếp. Có thể giảm thời hạn nếu sửa chữa tiến bộ (Điều 126)."
+  },
+  {
+    "id": "Q134",
+    "question": "Những hành vi nào bị cấm khi xử lý kỷ luật lao động?",
+    "reference_answer": "Cấm xâm phạm sức khỏe, nhân phẩm; cấm phạt tiền hoặc cắt lương thay cho xử lý kỷ luật; cấm xử lý hành vi không có trong nội quy, hợp đồng hoặc pháp luật (Điều 127)."
+  },
+  {
+    "id": "Q135",
+    "question": "Trong trường hợp nào người sử dụng lao động được quyền tạm đình chỉ công việc?",
+    "reference_answer": "Khi vụ việc có tình tiết phức tạp và việc tiếp tục làm việc sẽ gây khó khăn cho xác minh, NSDLĐ được tạm đình chỉ sau khi tham khảo ý kiến tổ chức đại diện NLĐ (Điều 128)."
+  },
+  {
+    "id": "Q136",
+    "question": "Trong thời gian tạm đình chỉ công việc, người lao động có được trả lương không?",
+    "reference_answer": "Có. Người lao động được tạm ứng 50% lương. Nếu không bị xử lý kỷ luật thì được trả đủ lương cho thời gian bị đình chỉ (Điều 128 khoản 2 và 4)."
+  },
+  {
+    "id": "Q137",
+    "question": "Người lao động gây thiệt hại cho doanh nghiệp có phải bồi thường không?",
+    "reference_answer": "Có. Nếu thiệt hại không nghiêm trọng do sơ suất và dưới 10 tháng lương tối thiểu thì bồi thường tối đa 3 tháng lương, trừ vào lương hằng tháng (Điều 129 khoản 1)."
+  },
+  {
+    "id": "Q138",
+    "question": "Người lao động làm mất tài sản doanh nghiệp sẽ bị xử lý như thế nào?",
+    "reference_answer": "Phải bồi thường một phần hoặc toàn bộ theo nội quy hoặc hợp đồng trách nhiệm, trừ khi có sự kiện bất khả kháng như thiên tai, dịch bệnh... (Điều 129 khoản 2)."
+  },
+  {
+    "id": "Q139",
+    "question": "Yếu tố nào cần cân nhắc khi quyết định mức bồi thường thiệt hại?",
+    "reference_answer": "Phải xét đến lỗi, mức độ thiệt hại thực tế, hoàn cảnh gia đình, nhân thân và tài sản của người lao động (Điều 130 khoản 1)."
+  },
+  {
+    "id": "Q140",
+    "question": "Người lao động không đồng ý với việc xử lý kỷ luật có thể làm gì?",
+    "reference_answer": "Có quyền khiếu nại với người sử dụng lao động, cơ quan có thẩm quyền hoặc khởi kiện theo trình tự pháp luật về giải quyết tranh chấp lao động (Điều 131)."
+  }
+]
